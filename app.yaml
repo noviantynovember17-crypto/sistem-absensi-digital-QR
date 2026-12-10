@@ -1,0 +1,22 @@
+
+kind: wasmer.io/App.v0
+name: absensi-sekolah-qr
+owner: noviantynovember17-crypto
+package: .
+env:
+  APP_NAME: "Absensi Sekolah QR Code"
+  APP_ENV: production
+  APP_KEY: "base64:kCpr1NGABcvBDl/luNc6+07HgO7HHMRgkMmYfYO4s3g="
+  APP_DEBUG: "false"
+  APP_URL: "https://absensi-sekolah-qr.wasmer.app"
+  APP_TIMEZONE: Asia/Jakarta
+  APP_LOCALE: id
+  DB_CONNECTION: mysql
+  SESSION_DRIVER: cookie
+  CACHE_STORE: database
+  QUEUE_CONNECTION: database
+  FILESYSTEM_DISK: public
+capabilities:
+  database:
+    engine: mysql
+app_id: da_RLmILtvUprwP
